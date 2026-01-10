@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: sans-serif;
-	font-size: 20px;
+	font-size: 15px;
 }
 .header {
     display: flex;
@@ -52,5 +52,6 @@ body {
     margin-bottom: 1rem;
 
 }
+
 
 
