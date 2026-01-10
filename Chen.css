@@ -10,7 +10,9 @@ body {
     padding: 2px 40px;
     text-align: center;
 	background-color: black;
-	color: white;
+}
+.header h1 {
+	color:white;
 }
 .nav a {
     margin-left: 20px;
@@ -50,3 +52,4 @@ body {
     margin-bottom: 1rem;
 
 }
+
